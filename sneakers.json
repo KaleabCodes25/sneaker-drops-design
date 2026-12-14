@@ -1,0 +1,33 @@
+
+[
+  {
+    "sneakerId": 1,
+    "brand": "Nike",
+    "model": "Running",
+    "price": 45.00
+  },
+  {
+    "sneakerId":2,
+    "brand": "Fubu",
+    "model": "Work",
+    "price": 40.00
+  },
+  {
+    "sneakerId":3,
+    "brand": "AirCloud",
+    "model": "Active",
+    "price": 50.00
+  },
+  {
+    "sneakerId":4,
+    "brand": "Yeezy",
+    "model": "Fashion",
+    "price": 60.00
+  },
+  {
+    "sneakerId":5,
+    "brand": "Jordan",
+    "model": "Active",
+    "price": 60.00
+  }
+]
