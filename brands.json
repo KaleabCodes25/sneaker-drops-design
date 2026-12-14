@@ -1,0 +1,34 @@
+[
+  {
+    "brandId": 1,
+    "name": " Potato",
+    "headquarters": {
+    "city": "Alexandria",
+      "country": "USA"}
+  },
+  {
+    "brandId": 2,
+    "name": " Donut",
+    "headquarters": {
+    "city": "Springfield",
+      "country": "USA"}
+  },
+  {
+    "brandId": 3,
+    "name": " Tomato",
+    "headquarters": {
+    "city": "Paris",
+      "country": "France"}
+  },
+  {
+    "brandId": 4,
+    "name": " Vodka",
+    "headquarters": {
+    "city": "Moscow",
+      "country": "Russia"}
+  }
+
+
+
+
+]
