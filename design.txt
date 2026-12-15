@@ -1,29 +1,41 @@
-4,GET /sneakers -> 200
-  GET /sneakers/2-> 200
-  POST /sneakers      {                            -> 201
-                     "sneakerId":6,
-                     "brand": "Gucci",
-                     "model": "Fashion",
-                     "price": 100.00
-                   }
+Sneaker Drops API, the design
 
-  PUT /sneakers/3  {                            -> 200
-                       "sneakerId":3,
-                       "brand": "Prada",
-                       "model": "Fashion",
-                       "price": 120.00
-                   }
-  DELETE /sneakers/4 -> 204
 
-5,Fail
-GET /sneakers/7          -> 404
-POST /sneakers  {         -> 400
-                  "sneakerId":6,
-                  brand": "Gucci",
-                  "model": Fashion",
-                  "price": 100.00
-                 }
-PUT /sneakers/77   -> 404
+The five operations
 
-6,
+GET     /sneakers       ->  200
+GET     /sneakers/5     ->  200
+POST    /sneakers       ->  201
+PUT     /sneakers/5     ->  200
+DELETE  /sneakers/5     ->  204
 
+
+The rows that fail
+
+A sneaker id that does not exist
+GET     /sneakers/999   ->  404
+PUT     /sneakers/999   ->  404
+DELETE  /sneakers/999   ->  404
+
+A body that is not valid JSON
+POST    /sneakers       ->  400
+PUT     /sneakers/5     ->  400
+
+A new sneaker with a blank model
+POST    /sneakers       ->  400
+
+
+Searching
+
+By brand
+GET     /sneakers?brand=Nike                    ->  200
+
+By price
+GET     /sneakers?maxPrice=150                  ->  200
+GET     /sneakers?minPrice=100&maxPrice=150     ->  200
+
+Brand and price together
+GET     /sneakers?brand=Nike&maxPrice=150       ->  200
+
+The sneakers of brand 3
+GET     /brands/3/sneakers                      ->  200
