@@ -1,0 +1,29 @@
+4,GET /sneakers -> 200
+  GET /sneakers/2-> 200
+  POST /sneakers      {                            -> 201
+                     "sneakerId":6,
+                     "brand": "Gucci",
+                     "model": "Fashion",
+                     "price": 100.00
+                   }
+
+  PUT /sneakers/3  {                            -> 200
+                       "sneakerId":3,
+                       "brand": "Prada",
+                       "model": "Fashion",
+                       "price": 120.00
+                   }
+  DELETE /sneakers/4 -> 204
+
+5,Fail
+GET /sneakers/7          -> 404
+POST /sneakers  {         -> 400
+                  "sneakerId":6,
+                  brand": "Gucci",
+                  "model": Fashion",
+                  "price": 100.00
+                 }
+PUT /sneakers/77   -> 404
+
+6,
+
